@@ -1,0 +1,15 @@
+{
+  "name": "data-insert-fcg",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Carga histórica de entrevistas en la base de datos de la plataforma",
+  "main": "src/main.js",
+  "scripts": {
+    "simular": "node src/main.js",
+    "cargar": "node src/main.js --ejecutar",
+    "deshacer": "node src/deshacer.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "pg": "^8.20.0" }
+}

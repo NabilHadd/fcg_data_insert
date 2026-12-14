@@ -1,0 +1,16 @@
+node_modules/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Datos personales: nunca se versionan
+data/**
+!data/input/
+!data/output/
+!data/input/.gitkeep
+!data/output/.gitkeep
+*.sql
+*.sql.gz
+*.dump
